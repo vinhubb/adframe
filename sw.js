@@ -1,5 +1,5 @@
 // 只缓存本站的应用和识别模型，不接触用户的媒体与项目。
-const key='adframe-955e709cc402',root=new URL('./',location.href).href;
+const key='adframe-02d9bcc3d2a6',root=new URL('./',location.href).href;
 const paths=[root,root+'index.html',root+'vision.js'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const store=await caches.open(key);
